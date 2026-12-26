@@ -1,0 +1,6 @@
+{
+  "name": "Invitación · Dulce Yanid",
+  "description": "Invitación digital elegante e interactiva para celebrar a Dulce Yanid el martes 29 de diciembre a las 5:30 PM en Montréal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
