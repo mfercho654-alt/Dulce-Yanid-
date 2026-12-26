@@ -1,3 +1,7 @@
+import celebrationVideoUrl from '../assets/video/dulce-yanid.mp4';
+import celebrationPosterUrl from '../assets/video/dulce-yanid-poster.jpg';
+import dinnerTableUrl from '../assets/images/dinner_table_ambiance_1798314184174.jpg';
+
 /**
  * CONFIGURACIÓN PRINCIPAL DE LA INVITACIÓN
  * ----------------------------------------
@@ -26,8 +30,10 @@ export const EVENT_CONFIG = {
   googleMapsUrl:
     'https://www.google.com/maps/search/?api=1&query=2534+Rue+Beaubien+E,+Montr%C3%A9al,+QC+H1Y+1G2',
   menuUrl: 'https://restaurantpatepalo.com/menu/',
-  videoSrc: '/assets/aistudio/snapgram.io_ifxvt05ng2fm_1892a8e0.mp4',
-  dinnerImageSrc: '/src/assets/images/dinner_table_ambiance_1798314184174.jpg',
+  videoSrc: celebrationVideoUrl,
+  videoFallbackSrc: './celebracion-dulce-yanid.mp4',
+  videoPosterSrc: celebrationPosterUrl,
+  dinnerImageSrc: dinnerTableUrl,
   invitationMessage:
     'Hay momentos especiales que se vuelven inolvidables cuando se comparten con las personas que más queremos. Te espero para brindar, cenar y celebrar juntos una noche muy especial.',
   reservationNote:
